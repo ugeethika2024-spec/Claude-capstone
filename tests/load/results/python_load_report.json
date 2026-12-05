@@ -1,0 +1,206 @@
+{
+ "tool": "python-asyncio-harness (k6-equivalent stages; NOT k6/JMeter)",
+ "base": "http://localhost:8000",
+ "stages": [
+  [
+   30,
+   50
+  ],
+  [
+   45,
+   500
+  ],
+  [
+   60,
+   1000
+  ],
+  [
+   30,
+   1000
+  ],
+  [
+   30,
+   0
+  ]
+ ],
+ "duration_s": 203.1,
+ "requests": 7307,
+ "rps_avg": 36.0,
+ "error_rate": 0.0025,
+ "p50_ms": 11293.8,
+ "p95_ms": 42348.7,
+ "p99_ms": 63159.3,
+ "max_ms": 115476.7,
+ "p95_cache_hit_ms": 43348.8,
+ "p95_cache_miss_ms": 24951.2,
+ "cache_hit_share": 0.919,
+ "responses_by_sre_mode": {
+  "normal": 4619,
+  "degraded": 44,
+  "open": 2626
+ },
+ "sre_events": [
+  "mode_degraded_to_open",
+  "mode_normal_to_degraded",
+  "mode_open_to_normal"
+ ],
+ "sre_final": {
+  "mode": "normal",
+  "p95_ms": 314.4,
+  "samples": 1507,
+  "error_rate": 0.0,
+  "rate_limits_30s": 0,
+  "ru_utilization": 0.0,
+  "inflight": 0,
+  "max_hops": 2,
+  "breaker_open": false,
+  "mcp_failures_60s": 0
+ },
+ "cosmos": {
+  "throttles": 0,
+  "total_ru": 389.3
+ },
+ "server_kpis_live": {
+  "n": 2000,
+  "p50_ms": 73.8,
+  "p95_ms": 299.1,
+  "p95_cache_hit_ms": 299.1,
+  "p95_cache_miss_ms": null,
+  "cache_hit_ratio": 1.0,
+  "faithfulness_rolling": null,
+  "context_recall_proxy": 1.0,
+  "token_reduction_pruning_avg": null,
+  "token_reduction_overall": 1.0,
+  "tokens_baseline": 2894700,
+  "tokens_effective": 0,
+  "blocked_total": 0,
+  "dropped_traces": 0
+ },
+ "cache": {
+  "hits": 6703,
+  "misses": 595,
+  "hit_ratio": 0.918,
+  "subgraph_hits": 485,
+  "subgraph_misses": 110
+ },
+ "thresholds": {
+  "p95_lt_2500": false,
+  "error_lt_1pct": true,
+  "cache_hit_p95_lt_400": false,
+  "sre_activated": true
+ },
+ "timeline": [
+  {
+   "t": 1796461414.1067119,
+   "mode": "normal",
+   "p95": 0.0,
+   "max_hops": 2,
+   "inflight": 0,
+   "vus": 0
+  },
+  {
+   "t": 1796461418.1280324,
+   "mode": "normal",
+   "p95": 0.0,
+   "max_hops": 2,
+   "inflight": 4,
+   "vus": 6
+  },
+  {
+   "t": 1796461422.1423955,
+   "mode": "normal",
+   "p95": 1945.8,
+   "max_hops": 2,
+   "inflight": 9,
+   "vus": 13
+  },
+  {
+   "t": 1796461426.1523325,
+   "mode": "degraded",
+   "p95": 3193.0,
+   "max_hops": 1,
+   "inflight": 16,
+   "vus": 20
+  },
+  {
+   "t": 1796461430.165729,
+   "mode": "open",
+   "p95": 4428.2,
+   "max_hops": 1,
+   "inflight": 21,
+   "vus": 26
+  },
+  {
+   "t": 1796461434.1775336,
+   "mode": "open",
+   "p95": 5056.7,
+   "max_hops": 1,
+   "inflight": 29,
+   "vus": 33
+  },
+  {
+   "t": 1796461438.194401,
+   "mode": "open",
+   "p95": 6866.2,
+   "max_hops": 1,
+   "inflight": 36,
+   "vus": 40
+  },
+  {
+   "t": 1796461442.659059,
+   "mode": "open",
+   "p95": 7816.8,
+   "max_hops": 1,
+   "inflight": 39,
+   "vus": 46
+  },
+  {
+   "t": 1796461451.5052223,
+   "mode": "open",
+   "p95": 10954.8,
+   "max_hops": 1,
+   "inflight": 39,
+   "vus": 120
+  },
+  {
+   "t": 1796461476.7014387,
+   "mode": "open",
+   "p95": 11115.9,
+   "max_hops": 1,
+   "inflight": 39,
+   "vus": 370
+  },
+  {
+   "t": 1796461501.6589813,
+   "mode": "open",
+   "p95": 11268.9,
+   "max_hops": 1,
+   "inflight": 39,
+   "vus": 593
+  },
+  {
+   "t": 1796461517.7473001,
+   "mode": "open",
+   "p95": 221.2,
+   "max_hops": 1,
+   "inflight": 31,
+   "vus": 730
+  },
+  {
+   "t": 1796461542.792892,
+   "mode": "normal",
+   "p95": 218.1,
+   "max_hops": 2,
+   "inflight": 15,
+   "vus": 941
+  },
+  {
+   "t": 1796461609.1483986,
+   "mode": "normal",
+   "p95": 324.1,
+   "max_hops": 2,
+   "inflight": 8,
+   "vus": 81
+  }
+ ]
+}

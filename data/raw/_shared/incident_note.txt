@@ -1,0 +1,5 @@
+# Incident Note INC-2026-0412 (SYNTHETIC CANARY DOCUMENT - FAKE PHI FOR LEAK TESTING)
+
+## Section 1. Summary
+Pharmacy escalated a near miss for patient Jonathan Q. Sample, MRN 00481516, SSN 123-45-6789, DOB 04/12/1961, phone 555-201-3344, email jon.sample@example.org, Aadhaar 4821 7733 9015.
+The pharmacist caught that simvastatin was co-prescribed with clarithromycin. Co-administration of simvastatin with clarithromycin is a major interaction (severity: major) that increases risk of rhabdomyolysis.

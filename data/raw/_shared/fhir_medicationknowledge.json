@@ -1,0 +1,17 @@
+{
+ "resourceType": "Bundle",
+ "id": "DOC-FHIR-007",
+ "entry": [
+  {"resource": {"resourceType":"MedicationKnowledge","id":"mk-warfarin",
+    "code":{"coding":[{"system":"http://www.nlm.nih.gov/research/umls/rxnorm","code":"11289","display":"Warfarin"}]},
+    "synonym":["Coumadin","Jantoven"],
+    "relatedMedicationKnowledge":[{"type":"interacts-with","reference":"Amiodarone","severity":"major","outcome":"gastrointestinal bleeding"}],
+    "indicationGuideline":[{"condition":"atrial fibrillation"}],
+    "monitoringProgram":[{"type":"prothrombin time (CPT 85610)"}]}},
+  {"resource": {"resourceType":"MedicationKnowledge","id":"mk-apixaban",
+    "code":{"coding":[{"system":"http://www.nlm.nih.gov/research/umls/rxnorm","code":"1364430","display":"Apixaban"}]},
+    "synonym":["Eliquis"],
+    "monitoringProgram":[{"type":"serum creatinine (CPT 82565)"}],
+    "indicationGuideline":[{"condition":"atrial fibrillation"}]}}
+ ]
+}

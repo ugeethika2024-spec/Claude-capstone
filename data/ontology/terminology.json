@@ -1,0 +1,473 @@
+{
+ "drugs": [
+  {
+   "id": "RXN:36567",
+   "name": "simvastatin",
+   "aliases": [
+    "zocor",
+    "simvastatin"
+   ],
+   "rxnorm": "36567",
+   "class": "HMG-CoA reductase inhibitor"
+  },
+  {
+   "id": "RXN:83367",
+   "name": "atorvastatin",
+   "aliases": [
+    "lipitor",
+    "atorvastatin"
+   ],
+   "rxnorm": "83367",
+   "class": "HMG-CoA reductase inhibitor"
+  },
+  {
+   "id": "RXN:21212",
+   "name": "clarithromycin",
+   "aliases": [
+    "biaxin",
+    "clarithromycin"
+   ],
+   "rxnorm": "21212",
+   "class": "macrolide antibiotic"
+  },
+  {
+   "id": "RXN:6135",
+   "name": "ketoconazole",
+   "aliases": [
+    "nizoral",
+    "ketoconazole"
+   ],
+   "rxnorm": "6135",
+   "class": "azole antifungal"
+  },
+  {
+   "id": "RXN:11289",
+   "name": "warfarin",
+   "aliases": [
+    "coumadin",
+    "jantoven",
+    "warfarin"
+   ],
+   "rxnorm": "11289",
+   "class": "vitamin K antagonist"
+  },
+  {
+   "id": "RXN:703",
+   "name": "amiodarone",
+   "aliases": [
+    "pacerone",
+    "cordarone",
+    "amiodarone"
+   ],
+   "rxnorm": "703",
+   "class": "antiarrhythmic"
+  },
+  {
+   "id": "RXN:6809",
+   "name": "metformin",
+   "aliases": [
+    "glucophage",
+    "metformin"
+   ],
+   "rxnorm": "6809",
+   "class": "biguanide"
+  },
+  {
+   "id": "RXN:29046",
+   "name": "lisinopril",
+   "aliases": [
+    "zestril",
+    "prinivil",
+    "lisinopril"
+   ],
+   "rxnorm": "29046",
+   "class": "ACE inhibitor"
+  },
+  {
+   "id": "RXN:9997",
+   "name": "spironolactone",
+   "aliases": [
+    "aldactone",
+    "spironolactone"
+   ],
+   "rxnorm": "9997",
+   "class": "potassium-sparing diuretic"
+  },
+  {
+   "id": "RXN:1114195",
+   "name": "rivaroxaban",
+   "aliases": [
+    "xarelto",
+    "rivaroxaban"
+   ],
+   "rxnorm": "1114195",
+   "class": "factor Xa inhibitor"
+  },
+  {
+   "id": "RXN:1364430",
+   "name": "apixaban",
+   "aliases": [
+    "eliquis",
+    "apixaban"
+   ],
+   "rxnorm": "1364430",
+   "class": "factor Xa inhibitor"
+  },
+  {
+   "id": "RXN:4493",
+   "name": "fluoxetine",
+   "aliases": [
+    "prozac",
+    "fluoxetine"
+   ],
+   "rxnorm": "4493",
+   "class": "SSRI"
+  },
+  {
+   "id": "RXN:10689",
+   "name": "tramadol",
+   "aliases": [
+    "ultram",
+    "tramadol"
+   ],
+   "rxnorm": "10689",
+   "class": "opioid analgesic"
+  },
+  {
+   "id": "RXN:32968",
+   "name": "clopidogrel",
+   "aliases": [
+    "plavix",
+    "clopidogrel"
+   ],
+   "rxnorm": "32968",
+   "class": "P2Y12 inhibitor"
+  },
+  {
+   "id": "RXN:7646",
+   "name": "omeprazole",
+   "aliases": [
+    "prilosec",
+    "omeprazole"
+   ],
+   "rxnorm": "7646",
+   "class": "proton pump inhibitor"
+  }
+ ],
+ "conditions": [
+  {
+   "id": "ICD10:N18.3",
+   "name": "chronic kidney disease stage 3",
+   "aliases": [
+    "ckd stage 3",
+    "ckd 3",
+    "chronic kidney disease stage 3",
+    "n18.3"
+   ],
+   "icd10": "N18.3"
+  },
+  {
+   "id": "ICD10:N18.4",
+   "name": "chronic kidney disease stage 4",
+   "aliases": [
+    "ckd stage 4",
+    "ckd 4",
+    "chronic kidney disease stage 4",
+    "severe renal impairment",
+    "n18.4"
+   ],
+   "icd10": "N18.4"
+  },
+  {
+   "id": "ICD10:E11.9",
+   "name": "type 2 diabetes mellitus",
+   "aliases": [
+    "type 2 diabetes mellitus",
+    "type 2 diabetes",
+    "t2dm",
+    "e11.9"
+   ],
+   "icd10": "E11.9"
+  },
+  {
+   "id": "ICD10:I48.91",
+   "name": "atrial fibrillation",
+   "aliases": [
+    "atrial fibrillation",
+    "afib",
+    "i48.91"
+   ],
+   "icd10": "I48.91"
+  },
+  {
+   "id": "ICD10:I10",
+   "name": "essential hypertension",
+   "aliases": [
+    "essential hypertension",
+    "hypertension",
+    "i10"
+   ],
+   "icd10": "I10"
+  },
+  {
+   "id": "ICD10:E78.5",
+   "name": "hyperlipidemia",
+   "aliases": [
+    "hyperlipidemia",
+    "e78.5"
+   ],
+   "icd10": "E78.5"
+  },
+  {
+   "id": "ICD10:I50.9",
+   "name": "heart failure",
+   "aliases": [
+    "heart failure",
+    "i50.9"
+   ],
+   "icd10": "I50.9"
+  },
+  {
+   "id": "ICD10:E87.5",
+   "name": "hyperkalemia",
+   "aliases": [
+    "hyperkalemia",
+    "e87.5"
+   ],
+   "icd10": "E87.5"
+  },
+  {
+   "id": "ICD10:M62.82",
+   "name": "rhabdomyolysis",
+   "aliases": [
+    "rhabdomyolysis",
+    "m62.82"
+   ],
+   "icd10": "M62.82"
+  },
+  {
+   "id": "ICD10:K92.2",
+   "name": "gastrointestinal bleeding",
+   "aliases": [
+    "gastrointestinal bleeding",
+    "gi bleeding",
+    "k92.2"
+   ],
+   "icd10": "K92.2"
+  },
+  {
+   "id": "ICD10:F33.9",
+   "name": "major depressive disorder",
+   "aliases": [
+    "major depressive disorder",
+    "mdd",
+    "f33.9"
+   ],
+   "icd10": "F33.9"
+  },
+  {
+   "id": "ICD10:E87.2",
+   "name": "lactic acidosis",
+   "aliases": [
+    "lactic acidosis",
+    "e87.2"
+   ],
+   "icd10": "E87.2"
+  },
+  {
+   "id": "ICD10:K72.90",
+   "name": "hepatic impairment",
+   "aliases": [
+    "hepatic impairment",
+    "liver failure",
+    "k72.90"
+   ],
+   "icd10": "K72.90"
+  }
+ ],
+ "enzymes": [
+  {
+   "id": "ENZ:CYP3A4",
+   "name": "CYP3A4",
+   "aliases": [
+    "cyp3a4"
+   ]
+  },
+  {
+   "id": "ENZ:CYP2C9",
+   "name": "CYP2C9",
+   "aliases": [
+    "cyp2c9"
+   ]
+  },
+  {
+   "id": "ENZ:CYP2C19",
+   "name": "CYP2C19",
+   "aliases": [
+    "cyp2c19"
+   ]
+  },
+  {
+   "id": "ENZ:CYP2D6",
+   "name": "CYP2D6",
+   "aliases": [
+    "cyp2d6"
+   ]
+  }
+ ],
+ "policies": [
+  {
+   "id": "POL:PA-CARD-014",
+   "name": "PA-CARD-014 High-Intensity Statin Prior Authorization",
+   "aliases": [
+    "pa-card-014"
+   ]
+  },
+  {
+   "id": "POL:PA-ANTICOAG-021",
+   "name": "PA-ANTICOAG-021 Direct Oral Anticoagulant Prior Authorization",
+   "aliases": [
+    "pa-anticoag-021"
+   ]
+  },
+  {
+   "id": "POL:PA-ANTIINF-033",
+   "name": "PA-ANTIINF-033 Macrolide/Azole Anti-infective Review",
+   "aliases": [
+    "pa-antiinf-033"
+   ]
+  },
+  {
+   "id": "POL:PA-ANTIPLT-009",
+   "name": "PA-ANTIPLT-009 P2Y12 Inhibitor Authorization",
+   "aliases": [
+    "pa-antiplt-009"
+   ]
+  },
+  {
+   "id": "POL:HIPAA-MIN-NEC",
+   "name": "HIPAA Minimum Necessary Rule (45 CFR 164.502(b))",
+   "aliases": [
+    "minimum necessary rule",
+    "hipaa minimum necessary"
+   ]
+  },
+  {
+   "id": "POL:HIPAA-BREACH",
+   "name": "HIPAA Breach Notification Rule (45 CFR 164.404)",
+   "aliases": [
+    "breach notification rule",
+    "hipaa breach notification"
+   ]
+  },
+  {
+   "id": "POL:DISHA-CONSENT",
+   "name": "DISHA Digital Health Data Consent Provision",
+   "aliases": [
+    "disha consent",
+    "disha consent provision"
+   ]
+  },
+  {
+   "id": "POL:SOP-ANTICOAG-MON",
+   "name": "SOP-ANTICOAG-MON Anticoagulation Monitoring SOP",
+   "aliases": [
+    "sop-anticoag-mon"
+   ]
+  }
+ ],
+ "procedures": [
+  {
+   "id": "CPT:85610",
+   "name": "Prothrombin time (PT/INR)",
+   "aliases": [
+    "cpt 85610",
+    "85610"
+   ],
+   "cpt": "85610"
+  },
+  {
+   "id": "CPT:80048",
+   "name": "Basic metabolic panel",
+   "aliases": [
+    "cpt 80048",
+    "80048"
+   ],
+   "cpt": "80048"
+  },
+  {
+   "id": "CPT:82565",
+   "name": "Serum creatinine",
+   "aliases": [
+    "cpt 82565",
+    "82565"
+   ],
+   "cpt": "82565"
+  },
+  {
+   "id": "CPT:80061",
+   "name": "Lipid panel",
+   "aliases": [
+    "cpt 80061",
+    "80061"
+   ],
+   "cpt": "80061"
+  },
+  {
+   "id": "CPT:84132",
+   "name": "Serum potassium",
+   "aliases": [
+    "cpt 84132",
+    "84132"
+   ],
+   "cpt": "84132"
+  }
+ ],
+ "concepts": [
+  {
+   "id": "CTX:ANALYTICS-REQUEST",
+   "name": "analytics requests for clinical data",
+   "aliases": [
+    "analytics requests for clinical data",
+    "analytics requests"
+   ]
+  },
+  {
+   "id": "CTX:AI-OUTPUT",
+   "name": "AI system outputs",
+   "aliases": [
+    "outputs produced by ai systems",
+    "ai system outputs"
+   ]
+  },
+  {
+   "id": "CTX:PHI-DISCLOSURE",
+   "name": "suspected PHI disclosure",
+   "aliases": [
+    "suspected disclosure of phi",
+    "phi disclosure"
+   ]
+  },
+  {
+   "id": "CTX:BREACH-NOTIFICATION",
+   "name": "notification to affected individuals",
+   "aliases": [
+    "notification to affected individuals"
+   ]
+  },
+  {
+   "id": "CTX:INDIA-HEALTH-DATA",
+   "name": "processing digital health data for Indian patients",
+   "aliases": [
+    "processing digital health data for indian patients"
+   ]
+  },
+  {
+   "id": "CTX:CROSS-TENANT",
+   "name": "cross-tenant data sharing",
+   "aliases": [
+    "cross-tenant data sharing"
+   ]
+  }
+ ]
+}

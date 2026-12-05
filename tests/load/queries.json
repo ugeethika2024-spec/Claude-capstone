@@ -1,0 +1,906 @@
+[
+{
+"tenant": "hosp_alpha",
+"q": "Does Zocor require prior authorization?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Which CPT code is used to monitor warfarin therapy?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Is metformin contraindicated in CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "What is the severity of the interaction between lisinopril and spironolactone?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Which policy governs outputs produced by AI systems under HIPAA?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Which CYP enzyme metabolizes Coumadin?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "What condition is Lipitor indicated for?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does combining Coumadin with Pacerone raise bleeding risk, and what lab monitoring is required for warfarin?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Why can clarithromycin not be safely combined with simvastatin? Explain the enzyme mechanism."
+},
+{
+"tenant": "hosp_alpha",
+"q": "A patient with CKD stage 4 takes Zocor and clarithromycin is proposed. Summarize the interaction, the renal dose adjustment and whether simvastatin needs prior authorization."
+},
+{
+"tenant": "hosp_alpha",
+"q": "For rivaroxaban in CKD stage 3, which dose adjustment and which prior authorization policy apply?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does ketoconazole interact with Xarelto, and does Xarelto need prior authorization?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Is spironolactone safe with lisinopril for a patient with CKD stage 4, and which monitoring code applies?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zocor need prior authorization at this hospital, and does it interact with clarithromycin?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does clarithromycin require prior authorization?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "What is the major interaction involving tramadol and fluoxetine and which enzyme does fluoxetine inhibit that tramadol relies on?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Glucophage interact with clopidogrel, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zocor interact with omeprazole, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Nizoral interact with metformin, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Glucophage interact with fluoxetine, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zocor interact with amiodarone, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Pacerone interact with apixaban, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Pacerone interact with simvastatin, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Coumadin interact with fluoxetine, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Eliquis interact with clopidogrel, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Lipitor interact with metformin, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with amiodarone, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Eliquis interact with tramadol, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Aldactone interact with omeprazole, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Plavix interact with rivaroxaban, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Eliquis interact with amiodarone, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Glucophage interact with simvastatin, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Plavix interact with simvastatin, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prilosec interact with lisinopril, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Biaxin interact with simvastatin, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Xarelto interact with warfarin, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Coumadin interact with clopidogrel, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Xarelto interact with apixaban, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Glucophage interact with clarithromycin, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zocor interact with lisinopril, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zocor interact with clarithromycin, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Biaxin interact with metformin, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prozac interact with amiodarone, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Eliquis interact with omeprazole, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Biaxin interact with omeprazole, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Xarelto interact with metformin, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with spironolactone, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Coumadin interact with rivaroxaban, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Lipitor interact with tramadol, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Biaxin interact with atorvastatin, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zocor interact with warfarin, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Biaxin interact with amiodarone, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zestril interact with atorvastatin, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prozac interact with clarithromycin, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Pacerone interact with spironolactone, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prozac interact with warfarin, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Plavix interact with spironolactone, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zestril interact with amiodarone, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prozac interact with spironolactone, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prilosec interact with atorvastatin, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Aldactone interact with rivaroxaban, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Xarelto interact with lisinopril, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zestril interact with clopidogrel, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Coumadin interact with apixaban, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Biaxin interact with apixaban, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Pacerone interact with metformin, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zocor interact with atorvastatin, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Pacerone interact with clarithromycin, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prilosec interact with clarithromycin, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zestril interact with rivaroxaban, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Coumadin interact with omeprazole, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Aldactone interact with ketoconazole, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Aldactone interact with tramadol, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Aldactone interact with apixaban, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Pacerone interact with tramadol, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prozac interact with ketoconazole, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with lisinopril, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Aldactone interact with atorvastatin, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Plavix interact with omeprazole, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Aldactone interact with clopidogrel, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Coumadin interact with tramadol, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Nizoral interact with omeprazole, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Plavix interact with apixaban, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Biaxin interact with spironolactone, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Nizoral interact with apixaban, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Glucophage interact with spironolactone, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Pacerone interact with omeprazole, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zocor interact with fluoxetine, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Plavix interact with atorvastatin, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Plavix interact with metformin, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Nizoral interact with rivaroxaban, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Plavix interact with ketoconazole, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prozac interact with atorvastatin, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Glucophage interact with lisinopril, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Lipitor interact with omeprazole, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zestril interact with simvastatin, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Ultram interact with apixaban, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prilosec interact with ketoconazole, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prozac interact with tramadol, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Lipitor interact with spironolactone, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Nizoral interact with warfarin, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Coumadin interact with ketoconazole, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zocor interact with ketoconazole, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Plavix interact with tramadol, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zestril interact with clarithromycin, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Nizoral interact with spironolactone, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with atorvastatin, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Plavix interact with clarithromycin, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Xarelto interact with clarithromycin, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Aldactone interact with metformin, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prilosec interact with clopidogrel, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Biaxin interact with tramadol, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Aldactone interact with amiodarone, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prilosec interact with amiodarone, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zocor interact with spironolactone, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zestril interact with spironolactone, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Aldactone interact with fluoxetine, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Glucophage interact with amiodarone, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Coumadin interact with amiodarone, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Ultram interact with warfarin, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with metformin, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zocor interact with rivaroxaban, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Coumadin interact with clarithromycin, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zestril interact with warfarin, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with ketoconazole, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prozac interact with apixaban, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Xarelto interact with omeprazole, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Nizoral interact with clarithromycin, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Glucophage interact with warfarin, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Nizoral interact with atorvastatin, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Biaxin interact with clopidogrel, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zestril interact with metformin, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Aldactone interact with simvastatin, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Ultram interact with rivaroxaban, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with simvastatin, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Pacerone interact with atorvastatin, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Glucophage interact with omeprazole, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prilosec interact with simvastatin, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Glucophage interact with atorvastatin, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zocor interact with metformin, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Nizoral interact with tramadol, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Plavix interact with lisinopril, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with fluoxetine, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prilosec interact with tramadol, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Eliquis interact with fluoxetine, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Nizoral interact with simvastatin, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with clarithromycin, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Xarelto interact with amiodarone, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prozac interact with omeprazole, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prilosec interact with spironolactone, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Pacerone interact with ketoconazole, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Aldactone interact with clarithromycin, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Glucophage interact with ketoconazole, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Xarelto interact with simvastatin, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Xarelto interact with spironolactone, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prozac interact with simvastatin, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Lipitor interact with lisinopril, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Coumadin interact with lisinopril, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prozac interact with rivaroxaban, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Coumadin interact with spironolactone, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Pacerone interact with lisinopril, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Glucophage interact with rivaroxaban, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Aldactone interact with warfarin, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Aldactone interact with lisinopril, and does spironolactone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Pacerone interact with fluoxetine, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zestril interact with tramadol, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Xarelto interact with fluoxetine, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Xarelto interact with atorvastatin, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Nizoral interact with fluoxetine, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Ultram interact with clopidogrel, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Plavix interact with warfarin, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Lipitor interact with ketoconazole, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Eliquis interact with simvastatin, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prilosec interact with metformin, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Glucophage interact with tramadol, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Nizoral interact with lisinopril, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prilosec interact with apixaban, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Eliquis interact with spironolactone, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Lipitor interact with clopidogrel, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Nizoral interact with amiodarone, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Eliquis interact with ketoconazole, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Pacerone interact with rivaroxaban, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Eliquis interact with metformin, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Biaxin interact with ketoconazole, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Xarelto interact with clopidogrel, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Biaxin interact with rivaroxaban, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Plavix interact with fluoxetine, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Pacerone interact with warfarin, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Biaxin interact with lisinopril, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Eliquis interact with clarithromycin, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zocor interact with tramadol, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Coumadin interact with simvastatin, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Prilosec interact with rivaroxaban, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prilosec interact with fluoxetine, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Ultram interact with omeprazole, and does tramadol need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Eliquis interact with lisinopril, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Plavix interact with amiodarone, and does clopidogrel need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prilosec interact with warfarin, and does omeprazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prozac interact with metformin, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prozac interact with lisinopril, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Coumadin interact with atorvastatin, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Biaxin interact with warfarin, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Eliquis interact with warfarin, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Lipitor interact with clarithromycin, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zestril interact with fluoxetine, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Eliquis interact with atorvastatin, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Lipitor interact with apixaban, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Coumadin interact with metformin, and does warfarin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Lipitor interact with warfarin, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zestril interact with apixaban, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zestril interact with omeprazole, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Lipitor interact with rivaroxaban, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zocor interact with apixaban, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Nizoral interact with clopidogrel, and does ketoconazole need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Xarelto interact with ketoconazole, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Lipitor interact with simvastatin, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Eliquis interact with rivaroxaban, and does apixaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Glucophage interact with apixaban, and does metformin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Lipitor interact with fluoxetine, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Xarelto interact with tramadol, and does rivaroxaban need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Lipitor interact with amiodarone, and does atorvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Zocor interact with clopidogrel, and does simvastatin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Prozac interact with clopidogrel, and does fluoxetine need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_beta",
+"q": "Does Zestril interact with ketoconazole, and does lisinopril need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Biaxin interact with fluoxetine, and does clarithromycin need prior authorization for a patient with CKD stage 4?"
+},
+{
+"tenant": "hosp_alpha",
+"q": "Does Pacerone interact with clopidogrel, and does amiodarone need prior authorization for a patient with CKD stage 4?"
+}
+]

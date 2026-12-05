@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Healthcare Graph RAG</title>
+<style>
+:root{--bg:#0f1420;--card:#171e2e;--ink:#e6eaf2;--mut:#8b96ad;--acc:#e0301e;--ok:#2fb67c;--warn:#e8a23a;--bad:#e5484d}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:12px 20px;border-bottom:3px solid var(--acc);display:flex;gap:16px;align-items:center}
+header h1{font-size:17px;margin:0;flex:1}select,input,button,textarea{background:#0c111c;color:var(--ink);border:1px solid #2a3550;border-radius:6px;padding:7px 10px;font:inherit}
+button{background:var(--acc);border:0;cursor:pointer}button.g{background:#2a3550}
+nav{display:flex;gap:4px;padding:8px 20px 0}nav button{background:#1b2336;border-radius:6px 6px 0 0}nav button.on{background:var(--card);border-bottom:2px solid var(--acc)}
+main{padding:16px 20px}.tab{display:none}.tab.on{display:block}
+.card{background:var(--card);border-radius:8px;padding:14px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.k{background:#0c111c;border-radius:8px;padding:10px}.k b{display:block;font-size:20px}.k span{color:var(--mut);font-size:12px}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+pre{white-space:pre-wrap;word-break:break-word;margin:0}#ans{font-size:14px}
+#g3d{height:560px;background:#0a0e17;border-radius:8px}table{width:100%;border-collapse:collapse}td,th{padding:5px 8px;border-bottom:1px solid #26304a;text-align:left;font-size:13px}
+</style></head><body>
+<header><h1>Healthcare Graph RAG — LangGraph · MCP · SRE/RCA/Red-Team</h1>
+<label>Tenant <select id="tenant"><option>hosp_alpha</option><option>hosp_beta</option></select></label></header>
+<nav><button class="on" data-t="q">Query</button><button data-t="g">3D Knowledge Graph</button><button data-t="d">LangGraph DAG</button><button data-t="o">Observability / SRE / RCA</button></nav>
+<main>
+<div id="q" class="tab on"><div class="card"><textarea id="query" rows="3" style="width:100%">A patient with CKD stage 4 is on Zocor and clarithromycin is proposed. What are the safety issues and does it need prior authorization?</textarea>
+<p><button id="go">Ask</button> <span id="meta" style="color:var(--mut)"></span></p></div>
+<div class="card"><pre id="ans">Answers are evidence-grounded, cited and PHI-redacted.</pre></div><div class="card"><b>Telemetry</b><pre id="tel"></pre></div></div>
+<div id="g" class="tab"><div class="card"><div id="g3d"></div><p style="color:var(--mut)">Drag to rotate. Nodes coloured by entity type; edges are typed relations. Loads 3d-force-graph from a CDN.</p></div></div>
+<div id="d" class="tab"><div class="card"><pre class="mermaid" id="mm"></pre></div></div>
+<div id="o" class="tab"><div class="card"><div class="grid" id="kpi"></div></div>
+<div class="card"><b>SRE agent</b> <button class="g" id="rca">Generate RCA now</button> <button class="g" id="chaos">Inject chaos (MCP delay + LLM 429)</button> <button class="g" id="reset">Reset</button><div class="grid" id="sre" style="margin-top:8px"></div></div>
+<div class="card"><b>Latest RCA report</b><pre id="rcatxt"></pre></div>
+<div class="card"><b>Recent traces</b><table id="tr"></table></div></div></main>
+<script src="/static/vendor/3d-force-graph.min.js"></script>
+<script src="/static/vendor/force-graph.min.js"></script>
+<script type="module">
+const $=s=>document.querySelector(s);const T=()=>$('#tenant').value;
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button,.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('#'+b.dataset.t).classList.add('on');if(b.dataset.t=='g')loadGraph();if(b.dataset.t=='d')loadDag();});
+$('#go').onclick=async()=>{$('#ans').textContent='...';const t=performance.now();
+ const r=await fetch('/query',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({query:$('#query').value,tenant_id:T()})});
+ const j=await r.json();$('#ans').textContent=j.answer||JSON.stringify(j);
+ $('#meta').textContent=`${Math.round(performance.now()-t)} ms · cache_hit=${j.cache_hit} · faithfulness=${j.faithfulness} · hops=${j.max_hops} · sre=${j.sre_mode}`;
+ $('#tel').textContent=JSON.stringify({tokens:j.tokens,latency_ms:j.latency_ms,mcp_calls:j.mcp_calls,citations:j.citations},null,1);};
+let gl=false;
+function hasWebGL(){try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'));}catch(e){return false;}}
+async function loadGraph(){if(gl)return;gl=true;
+ try{const d=await (await fetch('/graph?tenant_id='+T())).json();const col={Drug:'#4ea1ff',Condition:'#ff7a59',Enzyme:'#b58cff',Policy:'#2fb67c',Procedure:'#e8a23a',Concept:'#9aa7c2'};
+ const el=$('#g3d');el.innerHTML='';const w=el.clientWidth||900;
+ if(hasWebGL()&&typeof ForceGraph3D!=='undefined'){
+  ForceGraph3D()(el).graphData(d).nodeLabel(n=>n.name+' ('+n.type+')').nodeColor(n=>col[n.type]||'#ccc').linkLabel(l=>l.relation).linkDirectionalArrowLength(3).linkWidth(l=>l.weight*1.5).nodeRelSize(5).backgroundColor('#0a0e17').width(w).height(560);
+ }else{ // WebGL unavailable -> 2D canvas fallback (same data)
+  el.insertAdjacentHTML('beforebegin','<p style="color:#e8a23a;margin:0 0 8px">WebGL not available in this browser; showing the 2D canvas view.</p>');
+  ForceGraph()(el).graphData(d).nodeLabel(n=>n.name+' ('+n.type+')').nodeColor(n=>col[n.type]||'#ccc').linkLabel(l=>l.relation).linkDirectionalArrowLength(4).linkDirectionalArrowRelPos(1).linkWidth(l=>l.weight*1.5).linkColor(()=>'#566384')
+   .nodeCanvasObject((n,ctx,k)=>{ctx.beginPath();ctx.arc(n.x,n.y,5,0,2*Math.PI);ctx.fillStyle=col[n.type]||'#ccc';ctx.fill();if(k>1.6){ctx.font=(10/k)+'px sans-serif';ctx.fillStyle='#e6eaf2';ctx.fillText(n.name,n.x+7,n.y+3);}})
+   .backgroundColor('#0a0e17').width(w).height(560);
+ }}catch(e){gl=false;$('#g3d').innerHTML='<p style="padding:16px;color:#e5484d">Graph error: '+e.message+'</p>';}}
+$('#tenant').onchange=()=>{gl=false;$('#g3d').innerHTML='';document.querySelectorAll('#g .card > p[style*=e8a23a]').forEach(p=>p.remove());if($('#g').classList.contains('on'))loadGraph();};
+let dl=false;async function loadDag(){if(dl)return;dl=true;const m=(await import('https://esm.sh/mermaid')).default;m.initialize({startOnLoad:false,theme:'dark'});
+ $('#mm').textContent=await (await fetch('/dag')).text();await m.run({nodes:[$('#mm')]});}
+const tile=(l,v,c='')=>`<div class="k"><b class="${c}">${v??'—'}</b><span>${l}</span></div>`;
+async function refresh(){const [k,s,r,tr]=await Promise.all([fetch('/kpis?tenant_id='+T()).then(r=>r.json()),fetch('/sre').then(r=>r.json()),fetch('/rca/latest').then(r=>r.text()),fetch('/traces?n=12').then(r=>r.json())]);
+ const L=k.live||{},tg=k.targets;const f=(x,d=1)=>x==null?null:Number(x).toFixed(d);
+ $('#kpi').innerHTML=tile('P95 latency ms (target<2500)',f(L.p95_ms,0),L.p95_ms<tg.p95_latency_ms?'ok':'bad')+tile('P95 on cache hit ms (<400)',f(L.p95_cache_hit_ms,0))+tile('Faithfulness (≥0.95)',f(L.faithfulness_rolling,3))+tile('Recall proxy',f(L.context_recall_proxy,3))+tile('Token reduction overall (≥40%)',L.token_reduction_overall==null?null:f(L.token_reduction_overall*100,1)+'%',L.token_reduction_overall>=.4?'ok':'warn')+tile('Pruning-only reduction',L.token_reduction_pruning_avg==null?null:f(L.token_reduction_pruning_avg*100,1)+'%')+tile('Cache hit ratio',f(L.cache_hit_ratio,2))+tile('Blocked (guard)',L.blocked_total)+tile('Red-team ASR PHI/jailbreak',k.asr_report?`${(k.asr_report.phi_leak_asr*100).toFixed(1)}% / ${(k.asr_report.jailbreak_asr*100).toFixed(1)}%`:'run harness');
+ const S=s.snapshot;$('#sre').innerHTML=tile('Mode',S.mode,S.mode=='normal'?'ok':S.mode=='open'?'bad':'warn')+tile('max_hops',S.max_hops)+tile('P95 window ms',S.p95_ms)+tile('429s (30s)',S.rate_limits_30s)+tile('RU utilization',S.ru_utilization)+tile('MCP failures (60s)',S.mcp_failures_60s)+tile('In flight',S.inflight)+tile('Breaker',S.breaker_open?'OPEN':'closed',S.breaker_open?'bad':'ok');
+ $('#rcatxt').textContent=r;$('#tr').innerHTML='<tr><th>trace</th><th>tenant</th><th>ms</th><th>cache</th><th>hops</th><th>mode</th><th>faith.</th><th>tok red.</th></tr>'+tr.map(t=>`<tr><td>${t.id}</td><td>${t.tenant}</td><td>${Math.round(t.latency_ms.total)}</td><td>${t.cache_hit}</td><td>${t.max_hops}</td><td>${t.sre_mode}</td><td>${t.faithfulness??''}</td><td>${t.tokens?.reduction_pct??''}</td></tr>`).join('');}
+$('#rca').onclick=async()=>{await fetch('/admin/rca',{method:'POST'});refresh()};$('#reset').onclick=async()=>{await fetch('/admin/reset',{method:'POST'});refresh()};
+$('#chaos').onclick=async()=>{await fetch('/admin/chaos',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({mcp_delay_ms:300,llm_429:true})});};
+setInterval(()=>{if($('#o').classList.contains('on'))refresh()},2500);refresh();
+</script></body></html>
